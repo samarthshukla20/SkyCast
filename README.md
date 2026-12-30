@@ -214,6 +214,16 @@ Suggestions, bug reports, and improvements are welcome. For a code change, pleas
 
 ---
 
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this project, subject to the conditions of the MIT License.
+
+See the [LICENSE](LICENSE) file for the full license text.
+
+---
+
 ## Repository
 
 [github.com/samarthshukla20/SkyCast](https://github.com/samarthshukla20/SkyCast)
